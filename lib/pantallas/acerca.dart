@@ -26,9 +26,7 @@ class PantallaAcerca extends StatelessWidget {
                 backgroundColor: Colors.orange.shade100,
                 child: CircleAvatar(
                   radius: 60,
-                  backgroundImage: const NetworkImage(
-                    'https://i.pravatar.cc/150?img=11',
-                  ),
+                  backgroundImage: const AssetImage('assets/foto.jpeg'),
                   onBackgroundImageError: (e, s) {},
                   child: null,
                 ),
